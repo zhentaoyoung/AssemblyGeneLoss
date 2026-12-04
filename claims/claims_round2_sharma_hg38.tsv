@@ -1,0 +1,7 @@
+claim	species	genes
+Sharma2018_spermwhale	Physeter macrocephalus	AMPD3,BCO1,DSG4,DSC1,TGM5,GSDMA,MMP12
+Sharma2018_cetacean_epidermis	Tursiops truncatus	DSG4,DSC1,TGM5,GSDMA,MMP12
+Sharma2018_cetacean_epidermis	Orcinus orca	DSG4,DSC1,TGM5,GSDMA,MMP12
+Sharma2018_cetacean_epidermis	Balaenoptera acutorostrata	DSG4,DSC1,TGM5,GSDMA,MMP12
+Sharma2018_fruitbat	Pteropus vampyrus	RHBG,AQP6,FFAR3,APMAP,MOGAT2,FABP6,SLC27A6,FAM3B,SLC22A12,SLC22A6,SLC2A9
+Sharma2018_fruitbat	Pteropus alecto	RHBG,AQP6,FFAR3,APMAP,MOGAT2,FABP6,SLC27A6,FAM3B,SLC22A12,SLC22A6,SLC2A9

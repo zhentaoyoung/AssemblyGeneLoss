@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article and this archive."
+title: "AssemblyGeneLoss: code and data for false gene losses in fragmented mammalian genome assemblies"
+authors:
+  - family-names: "Yang"
+    given-names: "Zhentao"
+    affiliation: "Division of Dermatology, Department of Medicine, David Geffen School of Medicine, University of California, Los Angeles"
+version: "1.0.0"
+date-released: "2026-12-04"
+doi: "10.5281/zenodo.24849588"
+license: MIT
+repository-code: "https://github.com/zhentaoyoung/AssemblyGeneLoss"

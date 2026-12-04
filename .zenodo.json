@@ -1,0 +1,9 @@
+{
+  "title": "AssemblyGeneLoss: code and data for false gene losses in fragmented mammalian genome assemblies",
+  "upload_type": "software",
+  "description": "Code (MIT) and derived data (CC BY 4.0) for a paired comparison of TOGA2 gene-loss calls on fragmented and contiguous genome assemblies of 82 mammal species.",
+  "creators": [{"name": "Yang, Zhentao", "affiliation": "University of California, Los Angeles"}],
+  "license": "MIT",
+  "keywords": ["gene loss", "genome assembly quality", "comparative genomics", "TOGA2", "mammals"],
+  "version": "1.0.0"
+}

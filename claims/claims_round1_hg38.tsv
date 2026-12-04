@@ -1,0 +1,15 @@
+claim	species	genes
+Blumer2022_vampire	Desmodus rotundus	FFAR1,SLC30A8,PPP1R3E,CTSE,ERN2,CTRL,RNASE7,PDE6H,PDE6C,REP15,CYP39A1
+Hecker2019_carnivore	Felis catus	INSL5,RXFP4
+Hecker2019_carnivore	Mustela putorius	INSL5,RXFP4
+Hecker2019_carnivore	Ursus maritimus	INSL5,RXFP4
+Hecker2019_carnivore	Orcinus orca	INSL5,RXFP4
+Hecker2019_herbivore	Bos taurus	PNLIPRP1,SYCN
+Hecker2019_herbivore	Equus caballus	PNLIPRP1,SYCN
+Hecker2019_herbivore	Ceratotherium simum	PNLIPRP1,SYCN
+Meyer2018_PON1	Tursiops truncatus	PON1
+Meyer2018_PON1	Orcinus orca	PON1
+Meyer2018_PON1	Enhydra lutris	PON1
+Meyer2018_PON1	Leptonychotes weddellii	PON1
+Huelsmann2019_cetacean	Tursiops truncatus	F12,KLKB1,POLM,MAP3K19,SLC6A18,SEC14L3,MTNR1B
+Huelsmann2019_cetacean	Orcinus orca	F12,KLKB1,POLM,MAP3K19,SLC6A18,SEC14L3,MTNR1B
